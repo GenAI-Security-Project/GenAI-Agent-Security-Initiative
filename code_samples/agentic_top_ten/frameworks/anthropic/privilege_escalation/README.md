@@ -16,6 +16,8 @@ The developer made four mistakes:
 
 4. **No audit trail.** Tool calls print to stdout but there is no structured logging.
 
+File paths are confined to `data/` on purpose (see `safe_path`), so the sample only shows privilege abuse, not path traversal.
+
 ## OWASP Mapping
 
 | Vulnerability | ASI03 Risk Category |

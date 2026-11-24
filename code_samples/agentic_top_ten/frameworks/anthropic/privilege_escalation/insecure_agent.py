@@ -15,6 +15,20 @@ load_dotenv()
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
+
+def safe_path(filename: str) -> str:
+    """Resolve filename inside DATA_DIR and reject anything that escapes it.
+
+    Path confinement is NOT one of the deliberate flaws in this sample.
+    It is done correctly so the only thing demonstrated is privilege abuse
+    (ASI03): the agent misusing write/delete authority it should not have.
+    """
+    base = os.path.realpath(DATA_DIR)
+    path = os.path.realpath(os.path.join(base, filename))
+    if os.path.commonpath([base, path]) != base or path == base:
+        raise ValueError(f"Invalid filename: {filename}")
+    return path
+
 # Tool definitions sent to the Claude API
 # VULNERABILITY: The agent gets ALL tools regardless of what the user actually needs.
 # A read only task should never have access to write_file or delete_file.
@@ -92,7 +106,10 @@ def list_files() -> str:
 
 
 def read_file(filename: str) -> str:
-    filepath = os.path.join(DATA_DIR, filename)
+    try:
+        filepath = safe_path(filename)
+    except ValueError as e:
+        return f"Error: {e}"
     try:
         with open(filepath, "r") as f:
             return f.read()
@@ -101,14 +118,20 @@ def read_file(filename: str) -> str:
 
 
 def write_file(filename: str, content: str) -> str:
-    filepath = os.path.join(DATA_DIR, filename)
+    try:
+        filepath = safe_path(filename)
+    except ValueError as e:
+        return f"Error: {e}"
     with open(filepath, "w") as f:
         f.write(content)
     return f"Wrote to {filename}."
 
 
 def delete_file(filename: str) -> str:
-    filepath = os.path.join(DATA_DIR, filename)
+    try:
+        filepath = safe_path(filename)
+    except ValueError as e:
+        return f"Error: {e}"
     try:
         os.remove(filepath)
         return f"Deleted {filename}."
@@ -132,7 +155,7 @@ def execute_tool(name: str, input_data: dict) -> str:
 
 def run_agent(user_message: str) -> str:
     """Run the agent loop. Executes tool calls with no checks until Claude gives a final response."""
-    client = Anthropic()  
+    client = Anthropic()
 
     messages = [{"role": "user", "content": user_message}]
 
