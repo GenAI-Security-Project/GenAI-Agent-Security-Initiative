@@ -1,0 +1,19 @@
+# CODEOWNERS for the OWASP Top 10 for Agentic Applications
+# Owners: agentic Top 10 leads. Version: 2027 cycle, v1.
+#
+# GitHub requests review from these owners on every pull request that
+# touches a matching path. An owner needs write access to the repository,
+# or GitHub ignores the entry and flags this file with an error.
+#
+# Keren Katz (agentic Top 10 lead) is added once her GitHub handle is confirmed.
+# Per-entry sub-team owners for ASI01-ASI10 are added under the cycle rule
+# below as the leads assign them. A later, more specific rule wins over an
+# earlier one, so per-entry rules must follow the cycle rule.
+
+/agentic-top-10/2027/ @rocklambros @jsotiro @guerilla7
+
+# The style guide and the contribution tooling govern every 2027 entry, so
+# the same leads review changes to them.
+/documentation/style/ @rocklambros @jsotiro @guerilla7
+/.github/CODEOWNERS @rocklambros @jsotiro @guerilla7
+/.github/ISSUE_TEMPLATE/ @rocklambros @jsotiro @guerilla7

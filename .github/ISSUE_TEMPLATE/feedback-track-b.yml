@@ -1,0 +1,48 @@
+name: "Track B: Comment on a candidate entry"
+description: Give feedback on a candidate entry proposed for the 2027 list.
+title: "[Track B] <candidate name>: <short summary>"
+labels: ["track-b", "feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to comment on a candidate in [`agentic-top-10/2027/working/new_entry_candidates/`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/tree/main/agentic-top-10/2027/working/new_entry_candidates).
+        To propose a new candidate yourself, follow Track B in [`CONTRIBUTING.md`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/CONTRIBUTING.md). If you are not on the working group, use the Track C form.
+  - type: input
+    id: candidate
+    attributes:
+      label: Candidate entry
+      description: File name of the candidate, for example `agent-resource-exhaustion.md`.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Which section of the candidate does the feedback concern?
+      options:
+        - Description
+        - Common Examples of the Vulnerability
+        - Example Attack Scenarios
+        - Prevention and Mitigation Guidelines
+        - References
+        - Whole entry or scope
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Overlap with existing entries
+      description: Does the candidate overlap with ASI01-ASI10 or another candidate? Name the entry and explain.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What is wrong, missing, or unclear? Quote the text you are commenting on.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting incidents or references
+      description: Links to incidents, research, or advisories that support the feedback.

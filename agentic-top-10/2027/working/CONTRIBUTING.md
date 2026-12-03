@@ -17,7 +17,7 @@ For the broader project-level contributor overview, see the repository-root [`RE
 
 ## Who this is for
 
-<!-- OPEN: the agentic repository has no .github/CODEOWNERS file. The agentic Top 10 leads must supply the owner list, and a maintainer must add the file, before this row is accurate. -->
+<!-- OPEN: .github/CODEOWNERS names the agentic Top 10 leads (rocklambros, jsotiro, guerilla7) for all of agentic-top-10/2027/. Keren Katz is added once her GitHub handle is confirmed. Per-entry sub-team owners for ASI01-ASI10 are not assigned yet, so every entry routes to the leads until they are. John (jsotiro) was invited with write access on 2026-12-03; GitHub honors his entry once he accepts. Ron (guerilla7) is already an admin. -->
 | You are... | Use this track |
 |---|---|
 | Named in `CODEOWNERS` or on an entry sub-team and improving `ASI01`–`ASI10` content | [Track A](#track-a--upgrade-an-existing-entry) |
@@ -62,8 +62,7 @@ agentic-top-10/2027/
 
 Other directories you may touch indirectly:
 
-<!-- OPEN: .github/CODEOWNERS does not exist in the agentic repository. The agentic Top 10 leads must supply the owner list and a maintainer must add the file; link it here once it exists. -->
-- `.github/CODEOWNERS` — required reviewers (see [Review process](#review-process)).
+- [`.github/CODEOWNERS`](../../../.github/CODEOWNERS) — required reviewers (see [Review process](#review-process)).
 - [`documentation/style/`](../../../documentation/style/README.md) — style guide.
 
 ---
@@ -74,8 +73,7 @@ Use this track if you own, or are on the sub-team for, one of the numbered entri
 
 ### Step 1 — Confirm ownership
 
-<!-- OPEN: .github/CODEOWNERS does not exist in the agentic repository. The agentic Top 10 leads must supply the owner list before contributors can check it. -->
-Check `CODEOWNERS` to confirm you (or your sub-team) are the owner for the file you plan to edit. If you are not listed and the change is non-trivial, coordinate with the listed owner first — they control merge approval.
+Check [`CODEOWNERS`](../../../.github/CODEOWNERS) to confirm you (or your sub-team) are the owner for the file you plan to edit. If you are not listed and the change is non-trivial, coordinate with the listed owner first — they control merge approval.
 
 ### Step 2 — Clone or pull
 
@@ -107,7 +105,6 @@ Edit the existing file directly — do **not** copy it into `new_entry_candidate
 Scope guidance for sub-teams:
 
 - **Prefer small, incremental PRs** over one large rewrite. Each PR should address one coherent topic (e.g., "add multimodal attack scenarios", "refresh references", "clarify mitigation #3"). Large PRs slow reviews and invite merge conflicts.
-<!-- OPEN: CODEOWNERS does not exist in the agentic repository; the agentic Top 10 leads must supply it before owners can be notified this way. -->
 - **Coordinate cross-entry changes.** If your upgrade touches terminology, examples, or mitigations referenced by other `ASIXX` entries, notify the affected CODEOWNERS in your PR description.
 - **Artifacts go in [`agentic-top-10/2027/working/artifacts/`](./artifacts/).** Diagrams and images live there; reference them with relative links (e.g., `![Architecture](./artifacts/architecture.png)`).
 - **Do not renumber entries.** Numbering is owned by the core team; propose renumbering in a separate issue.
@@ -228,7 +225,6 @@ Open the PR against `GenAI-Security-Project/GenAI-Agent-Security-Initiative:main
 
 ### Step 8 — Respond to review
 
-<!-- OPEN: CODEOWNERS does not exist in the agentic repository; the agentic Top 10 leads must supply it. -->
 See [Review process](#review-process). New-entry PRs typically go through several rounds of revision; expect scope, wording, and scenario feedback from CODEOWNERS.
 
 ### Step 9 — After acceptance
@@ -251,7 +247,6 @@ Read the existing entries in [`agentic-top-10/2027/working/`](./) and the candid
 
 ### Step 2 — Open a Track C submission issue
 
-<!-- OPEN: the Track C issue form (feedback-track-c.yml) does not exist yet. A maintainer must add it under the repository-root .github/ISSUE_TEMPLATE/, and someone with Triage or Write access must create the track-c and submission labels, before this link works. -->
 Open a new issue with the [Track C submission form](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-c.yml). The form asks for:
 
 1. The entry name.
@@ -339,8 +334,7 @@ Use `--force-with-lease` (not `--force`) so you do not clobber reviewer commits 
 
 1. Open your PR. Fill out the description completely.
 2. CI and any hooks run. Address any automated feedback.
-<!-- OPEN: CODEOWNERS does not exist in the agentic repository, so GitHub cannot auto-request owners yet. The agentic Top 10 leads must supply the owner list and a maintainer must add the file. -->
-3. Request review from at least one reviewer. Once a `CODEOWNERS` file exists, GitHub auto-requests the owners of changed paths.
+3. GitHub auto-requests review from the [`CODEOWNERS`](../../../.github/CODEOWNERS) of the changed paths. Request review from at least one of them if none was requested.
 4. Reviewers leave comments. Respond to each one. Either apply the suggestion or explain why not.
 5. When a conversation is resolved, click **"Resolve conversation"** on it — branch protection requires all threads resolved before merge.
 6. If you push new commits after approval, the existing approvals are dismissed. Re-request review.
@@ -372,7 +366,6 @@ Entry-specific rules (section order, heading level per section, *Example of Risk
 
 ## Getting help
 
-<!-- OPEN: CODEOWNERS does not exist in the agentic repository; the agentic Top 10 leads must supply it before contributors can tag owners. -->
 - **Content questions** (what belongs in which section, scope of your entry): open a GitHub issue and tag the relevant CODEOWNERS.
 - **Style questions**: reread [`documentation/style/entries.md`](../../../documentation/style/entries.md); if unclear, open an issue so the ambiguity gets fixed in the style guide itself.
 - **Workflow / tooling questions** (signing, rebasing, branch protection): open an issue or ask in your PR description — reviewers will help.

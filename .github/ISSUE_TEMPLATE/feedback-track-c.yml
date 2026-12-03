@@ -1,0 +1,63 @@
+name: "Track C: Submit your own new entry"
+description: Put forward a risk or vulnerability that no existing ASI entry covers.
+title: "[Track C] <entry name>"
+labels: ["track-c", "submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you submit, read the existing entries in [`agentic-top-10/2027/working/`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/tree/main/agentic-top-10/2027/working) and the candidates in [`new_entry_candidates/`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/tree/main/agentic-top-10/2027/working/new_entry_candidates). If your risk is a variant of one of them, use the Track A or Track B form instead.
+        The working group reviews each submission. See Track C in [`CONTRIBUTING.md`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/CONTRIBUTING.md).
+  - type: input
+    id: entry-name
+    attributes:
+      label: Entry name
+      description: A short name for the risk.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the risk in one sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Why no existing ASI entry covers it
+      description: Explain what ASI01-ASI10 miss and why this risk needs its own entry.
+    validations:
+      required: true
+  - type: textarea
+    id: incidents
+    attributes:
+      label: Example incidents or links
+      description: Real-world incidents, research, advisories, or proofs of concept.
+    validations:
+      required: true
+  - type: dropdown
+    id: closest-entry
+    attributes:
+      label: Closest existing ASI entry
+      options:
+        - "ASI01: Agent Goal Hijack"
+        - "ASI02: Tool Misuse and Exploitation"
+        - "ASI03: Identity and Privilege Abuse"
+        - "ASI04: Agentic Supply Chain Vulnerabilities"
+        - "ASI05: Unexpected Code Execution (RCE)"
+        - "ASI06: Memory & Context Poisoning"
+        - "ASI07: Insecure Inter-Agent Communication"
+        - "ASI08: Cascading Failures"
+        - "ASI09: Human-Agent Trust Exploitation"
+        - "ASI10: Rogue Agents"
+        - None of these
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: License consent
+      options:
+        - label: I agree to publish this submission under the repository's license, the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
+          required: true
