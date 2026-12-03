@@ -26,7 +26,8 @@ Each example is accompanied by a description of the vulnerability.
 
 ## Contributing
 
-The guidelines for contributing are described in the [CONTRIBUTING.md](CONTRIBUTING.md) file.
+* Code samples: see [`code_samples/CONTRIBUTING.md`](code_samples/CONTRIBUTING.md).
+* OWASP Top 10 for Agentic Applications 2027 entries: see [`agentic-top-10/2027/working/CONTRIBUTING.md`](agentic-top-10/2027/working/CONTRIBUTING.md).
 
 ## How to join the ASI
 
