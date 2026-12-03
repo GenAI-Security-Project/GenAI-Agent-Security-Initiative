@@ -24,7 +24,6 @@ The published release also includes an OWASP Agentic AI security mapping matrix 
 
 ## Corrections and Feedback
 
-<!-- OPEN: the three track issue forms do not exist yet. A maintainer must add them under the repository-root .github/ISSUE_TEMPLATE/, and someone with Triage or Write access must create their labels, before these links work. -->
 * [Comment on an existing entry (Track A)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-a.yml)
 * [Comment on a candidate entry (Track B)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-b.yml)
 * [Submit your own new entry (Track C)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-c.yml)

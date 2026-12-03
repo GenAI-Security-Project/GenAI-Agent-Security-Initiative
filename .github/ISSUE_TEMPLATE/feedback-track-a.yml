@@ -1,0 +1,60 @@
+name: "Track A: Comment on an existing entry"
+description: Give feedback on one of the ASI01-ASI10 entries under review for the 2027 cycle.
+title: "[Track A] ASIXX: <short summary>"
+labels: ["track-a", "feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to comment on an entry in [`agentic-top-10/2027/working/`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/tree/main/agentic-top-10/2027/working).
+        To propose a change to the text yourself, open a pull request instead. See [`CONTRIBUTING.md`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/CONTRIBUTING.md), Track A.
+  - type: dropdown
+    id: entry
+    attributes:
+      label: Entry
+      description: Which entry is this feedback about?
+      options:
+        - "ASI00: Preface"
+        - "ASI01: Agent Goal Hijack"
+        - "ASI02: Tool Misuse and Exploitation"
+        - "ASI03: Identity and Privilege Abuse"
+        - "ASI04: Agentic Supply Chain Vulnerabilities"
+        - "ASI05: Unexpected Code Execution (RCE)"
+        - "ASI06: Memory & Context Poisoning"
+        - "ASI07: Insecure Inter-Agent Communication"
+        - "ASI08: Cascading Failures"
+        - "ASI09: Human-Agent Trust Exploitation"
+        - "ASI10: Rogue Agents"
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Which section of the entry does the feedback concern?
+      options:
+        - Description
+        - Common Examples of the Vulnerability
+        - Example Attack Scenarios
+        - Prevention and Mitigation Guidelines
+        - References
+        - Whole entry or scope
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What is wrong, missing, or unclear? Quote the text you are commenting on.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-change
+    attributes:
+      label: Proposed change
+      description: Suggested wording or content, if you have one.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting incidents or references
+      description: Links to incidents, research, or advisories that support the feedback.
