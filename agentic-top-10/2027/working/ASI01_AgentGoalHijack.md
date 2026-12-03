@@ -39,6 +39,4 @@ Agent Goal Hijack differs from ASI06 (Memory & Context Poisoning) and ASI10 (Rog
 1. [Security Advisory: ChatGPT Crawler Reflective DDOS Vulnerability](https://github.com/bf/security-advisories/blob/main/2025-01-ChatGPT-Crawler-Reflective-DDOS-Vulnerability.md): **Benjamin Flesch**
 2. [Breaking down 'EchoLeak', the First Zero-Click AI Vulnerability Enabling Data Exfiltration from Microsoft 365 Copilot](https://www.aim.security/post/echoleak-blogpost): **Aim Labs**
 3. [ChatGPT Plugin Exploit Explained: From Prompt Injection to Accessing Private Data](https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./): **Embrace The Red**
-4. AgentFlayer: 0click inception attack on ChatGPT users: **Zenity Labs**
-
-<!-- OPEN: reference 4 has no confirmed source. No Zenity Labs post or talk carries this title. The closest candidate is https://labs.zenity.io/post/agentflayer-chatgpt-connectors-0click-attack-5b41 ("AgentFlayer: ChatGPT Connectors 0click Attack"), which covers the Google Doc to ChatGPT chain but not the business-decision manipulation. The entry lead must confirm the intended source. -->
+4. [AgentFlayer: AI Enterprise Compromise - 0click Exploit Methods (Black Hat USA 2025)](https://labs.zenity.io/p/hsc25): **Zenity Labs**
