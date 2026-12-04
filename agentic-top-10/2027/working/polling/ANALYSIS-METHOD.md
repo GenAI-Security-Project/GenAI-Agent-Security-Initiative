@@ -13,7 +13,19 @@ The two are combined on a common rank scale. Where uncertainty means two entries
 
 ## How incident evidence is counted
 
-Every agentic incident or disclosed-vulnerability record in the collection, about 1,300 groups of related reports, is reviewed by an automated panel of five language models from five different providers. Each reviewer answers two questions from the source documents:
+Every agentic incident or disclosed-vulnerability record in the collection, about 1,300 groups of related reports, is reviewed by an automated panel of five language models from five different providers:
+
+| Reviewer | Provider |
+|---|---|
+| Claude Fable 5.2 | Anthropic |
+| GPT-6.2 Astra | OpenAI |
+| Gemini (current Pro model) | Google |
+| DeepSeek V4 Pro | DeepSeek |
+| Qwen (current flagship model) | Alibaba |
+
+Exact model versions are recorded in the lock record. None of the five is the model that originally classified the records. If a reviewer declines more than one record in ten, Claude Opus 5.5 takes its place, and the substitution is reported.
+
+A sixth model, Jev (TypeSafe), labels the same records as an **unscored shadow reviewer**. Its answers never count toward any result. They are compared with the panel only to see whether it would be a reliable reviewer in a future cycle. Each reviewer answers two questions from the source documents:
 
 1. Is this a genuine real-world incident or disclosed vulnerability?
 2. Which of ASI01–ASI10 does it show?
@@ -45,4 +57,5 @@ Suggestions are grouped when they describe the same risk, and counted by how man
 - Incident snapshot manifest hash: *(added at lock)*
 - Analysis code commit: *(added at lock)*
 - Ballot responses received at lock time: *(added at lock)*
+- Exact reviewer model versions: *(added at lock)*
 - Lock date: *(added at lock)*
