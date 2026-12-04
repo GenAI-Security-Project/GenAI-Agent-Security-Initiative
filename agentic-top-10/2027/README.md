@@ -3,7 +3,7 @@
 * **Status:** In community review. Current edition: OWASP Top 10 for Agentic Applications for 2026 (released December 10, 2025)
 * **Official publication:** [Get the OWASP Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
 
-Files under [`working/`](./working/) record the community review cycle: the entries under review, candidate entries, and contribution instructions. The files in `final/` will be the canonical Markdown source once the cycle publishes.
+Files under [`working/`](./working/) record the community review cycle: the entries under review and contribution instructions. This cycle carries no new candidate entries; community suggestions for new entries go through Track B. The files in `final/` will be the canonical Markdown source once the cycle publishes.
 
 ## Entries under review (published 2026 edition)
 
@@ -25,9 +25,8 @@ The published release also includes an OWASP Agentic AI security mapping matrix 
 ## Corrections and Feedback
 
 * [Comment on an existing entry (Track A)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-a.yml)
-* [Comment on a candidate entry (Track B)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-b.yml)
-* [Submit your own new entry (Track C)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-c.yml)
+* [Submit your own new entry (Track B)](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/issues/new?template=feedback-track-b.yml)
 
-See [`working/CONTRIBUTING.md`](./working/CONTRIBUTING.md) for the three tracks.
+See [`working/CONTRIBUTING.md`](./working/CONTRIBUTING.md) for the two tracks.
 
 Changes to the canonical source must be submitted through a pull request and follow the repository's review and branch-protection requirements.

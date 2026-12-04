@@ -1,48 +1,63 @@
-name: "Track B: Comment on a candidate entry"
-description: Give feedback on a candidate entry proposed for the 2027 list.
-title: "[Track B] <candidate name>: <short summary>"
-labels: ["track-b", "feedback"]
+name: "Track B: Submit your own new entry"
+description: Put forward a risk or vulnerability that no existing ASI entry covers.
+title: "[Track B] <entry name>"
+labels: ["track-b", "submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form to comment on a candidate in [`agentic-top-10/2027/working/new_entry_candidates/`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/tree/main/agentic-top-10/2027/working/new_entry_candidates).
-        To propose a new candidate yourself, follow Track B in [`CONTRIBUTING.md`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/CONTRIBUTING.md). If you are not on the working group, use the Track C form.
+        Before you submit, read the existing entries in [`agentic-top-10/2027/working/`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/tree/main/agentic-top-10/2027/working). If your risk is a variant of one of them, use the Track A form instead.
+        The working group reviews each submission. See Track B in [`CONTRIBUTING.md`](https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/CONTRIBUTING.md).
   - type: input
-    id: candidate
+    id: entry-name
     attributes:
-      label: Candidate entry
-      description: File name of the candidate, for example `agent-resource-exhaustion.md`.
+      label: Entry name
+      description: A short name for the risk.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the risk in one sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Why no existing ASI entry covers it
+      description: Explain what ASI01-ASI10 miss and why this risk needs its own entry.
+    validations:
+      required: true
+  - type: textarea
+    id: incidents
+    attributes:
+      label: Example incidents or links
+      description: Real-world incidents, research, advisories, or proofs of concept.
     validations:
       required: true
   - type: dropdown
-    id: section
+    id: closest-entry
     attributes:
-      label: Section
-      description: Which section of the candidate does the feedback concern?
+      label: Closest existing ASI entry
       options:
-        - Description
-        - Common Examples of the Vulnerability
-        - Example Attack Scenarios
-        - Prevention and Mitigation Guidelines
-        - References
-        - Whole entry or scope
+        - "ASI01: Agent Goal Hijack"
+        - "ASI02: Tool Misuse and Exploitation"
+        - "ASI03: Identity and Privilege Abuse"
+        - "ASI04: Agentic Supply Chain Vulnerabilities"
+        - "ASI05: Unexpected Code Execution (RCE)"
+        - "ASI06: Memory & Context Poisoning"
+        - "ASI07: Insecure Inter-Agent Communication"
+        - "ASI08: Cascading Failures"
+        - "ASI09: Human-Agent Trust Exploitation"
+        - "ASI10: Rogue Agents"
+        - None of these
     validations:
       required: true
-  - type: textarea
-    id: overlap
+  - type: checkboxes
+    id: consent
     attributes:
-      label: Overlap with existing entries
-      description: Does the candidate overlap with ASI01-ASI10 or another candidate? Name the entry and explain.
-  - type: textarea
-    id: feedback
-    attributes:
-      label: Feedback
-      description: What is wrong, missing, or unclear? Quote the text you are commenting on.
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: Supporting incidents or references
-      description: Links to incidents, research, or advisories that support the feedback.
+      label: License consent
+      options:
+        - label: I agree to publish this submission under the repository's license, the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
+          required: true
