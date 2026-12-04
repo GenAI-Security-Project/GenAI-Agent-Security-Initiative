@@ -1,0 +1,171 @@
+{
+  "_meta": {
+    "repo": "GenAI-Security-Project/GenAI-Agent-Security-Initiative",
+    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform",
+    "labels": [
+      {
+        "name": "track-a",
+        "color": "5319E7",
+        "description": "Track A: feedback on a published 2026 entry"
+      },
+      {
+        "name": "feedback",
+        "color": "FBCA04",
+        "description": "Community feedback on a specific entry"
+      },
+      {
+        "name": "ASI01",
+        "color": "C5DEF5",
+        "description": "ASI01 Agent Goal Hijack"
+      },
+      {
+        "name": "ASI02",
+        "color": "C5DEF5",
+        "description": "ASI02 Tool Misuse and Exploitation"
+      },
+      {
+        "name": "ASI03",
+        "color": "C5DEF5",
+        "description": "ASI03 Identity and Privilege Abuse"
+      },
+      {
+        "name": "ASI04",
+        "color": "C5DEF5",
+        "description": "ASI04 Agentic Supply Chain Vulnerabilities"
+      },
+      {
+        "name": "ASI05",
+        "color": "C5DEF5",
+        "description": "ASI05 Unexpected Code Execution (RCE)"
+      },
+      {
+        "name": "ASI06",
+        "color": "C5DEF5",
+        "description": "ASI06 Memory & Context Poisoning"
+      },
+      {
+        "name": "ASI07",
+        "color": "C5DEF5",
+        "description": "ASI07 Insecure Inter-Agent Communication"
+      },
+      {
+        "name": "ASI08",
+        "color": "C5DEF5",
+        "description": "ASI08 Cascading Failures"
+      },
+      {
+        "name": "ASI09",
+        "color": "C5DEF5",
+        "description": "ASI09 Human-Agent Trust Exploitation"
+      },
+      {
+        "name": "ASI10",
+        "color": "C5DEF5",
+        "description": "ASI10 Rogue Agents"
+      }
+    ]
+  },
+  "track_a": [
+    {
+      "id": "ASI01",
+      "title": "[Track A] Feedback: ASI01 — Agent Goal Hijack",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI01"
+      ],
+      "body": "## Community review feedback: ASI01 Agent Goal Hijack\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI01 Agent Goal Hijack**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI01_AgentGoalHijack.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI01**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI02",
+      "title": "[Track A] Feedback: ASI02 — Tool Misuse and Exploitation",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI02"
+      ],
+      "body": "## Community review feedback: ASI02 Tool Misuse and Exploitation\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI02 Tool Misuse and Exploitation**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI02_ToolMisuseAndExploitation.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI02**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI03",
+      "title": "[Track A] Feedback: ASI03 — Identity and Privilege Abuse",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI03"
+      ],
+      "body": "## Community review feedback: ASI03 Identity and Privilege Abuse\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI03 Identity and Privilege Abuse**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI03_IdentityAndPrivilegeAbuse.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI03**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI04",
+      "title": "[Track A] Feedback: ASI04 — Agentic Supply Chain Vulnerabilities",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI04"
+      ],
+      "body": "## Community review feedback: ASI04 Agentic Supply Chain Vulnerabilities\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI04 Agentic Supply Chain Vulnerabilities**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI04_AgenticSupplyChainVulnerabilities.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI04**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI05",
+      "title": "[Track A] Feedback: ASI05 — Unexpected Code Execution (RCE)",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI05"
+      ],
+      "body": "## Community review feedback: ASI05 Unexpected Code Execution (RCE)\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI05 Unexpected Code Execution (RCE)**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI05_UnexpectedCodeExecutionRCE.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI05**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI06",
+      "title": "[Track A] Feedback: ASI06 — Memory & Context Poisoning",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI06"
+      ],
+      "body": "## Community review feedback: ASI06 Memory & Context Poisoning\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI06 Memory & Context Poisoning**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI06_MemoryAndContextPoisoning.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI06**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI07",
+      "title": "[Track A] Feedback: ASI07 — Insecure Inter-Agent Communication",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI07"
+      ],
+      "body": "## Community review feedback: ASI07 Insecure Inter-Agent Communication\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI07 Insecure Inter-Agent Communication**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI07_InsecureInterAgentCommunication.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI07**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI08",
+      "title": "[Track A] Feedback: ASI08 — Cascading Failures",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI08"
+      ],
+      "body": "## Community review feedback: ASI08 Cascading Failures\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI08 Cascading Failures**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI08_CascadingFailures.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI08**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI09",
+      "title": "[Track A] Feedback: ASI09 — Human-Agent Trust Exploitation",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI09"
+      ],
+      "body": "## Community review feedback: ASI09 Human-Agent Trust Exploitation\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI09 Human-Agent Trust Exploitation**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI09_HumanAgentTrustExploitation.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI09**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    },
+    {
+      "id": "ASI10",
+      "title": "[Track A] Feedback: ASI10 — Rogue Agents",
+      "labels": [
+        "track-a",
+        "feedback",
+        "ASI10"
+      ],
+      "body": "## Community review feedback: ASI10 Rogue Agents\n\nTrack A: the published 2026 entries. This issue collects **qualitative feedback** on **ASI10 Rogue Agents**, one of the published 2026 entries. Submit your scores on the community ballot. One ballot covers every published entry.\n\n- **Vote**: https://docs.google.com/forms/d/e/1FAIpQLScD7TlCjzyL4U3HzU9YVnbOy-0LG5XCl8sYj8yP7_J4UQvIDw/viewform\n- **Read the entry**: https://github.com/GenAI-Security-Project/GenAI-Agent-Security-Initiative/blob/main/agentic-top-10/2027/working/ASI10_RogueAgents.md\n- **Code of Conduct**: https://owasp.org/www-policy/operational/code-of-conduct\n\n### Scoring rubric\n\n- Importance (1 Not important, 5 Critical)\n- Clarity (1 Confusing, 5 Crystal clear)\n\n### How to comment\n\nReply to this issue with feedback specific to **ASI10**. Use one comment per topic so the working group can triage cleanly. Format we like:\n\n```\nSection: <which section of the entry>\nIssue: <what is wrong, missing, or unclear>\nProposed change: <your suggested fix or addition>\nEvidence: <CVE, paper, incident, or research note ID if applicable>\n```\n\n### Out of scope here\n\n- A new entry of your own: use the Track B submission form\n\n### Triage\n\nWorking group entry leads classify each comment as:\n- **actionable**: feeds the revision of this entry\n- **clarification**: requires a reply, not action\n- **out-of-scope**: closed with a redirect\n"
+    }
+  ],
+  "track_b": []
+}
