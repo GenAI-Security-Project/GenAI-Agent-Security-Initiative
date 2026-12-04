@@ -51,8 +51,6 @@ It maps to T1 Memory Poisoning in Agentic Threats and Mitigations, with related 
 5. [Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents](https://arxiv.org/abs/2504.19956): **arXiv (Narajala et al., 2025)**
 6. [Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory](https://arxiv.org/abs/2504.07952): **arXiv (Suzgun et al., 2025)**
 7. [Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](https://arxiv.org/abs/2508.16153): **arXiv (Zhou et al., 2025)**
-8. AgentFlayer: persistent 0click exploit on ChatGPT: **Zenity Labs**
+8. [Black Hat USA 2025 | AI Enterprise Compromise - 0click Exploit Methods](https://www.youtube.com/watch?v=M_BDq2hTJxU): **Black Hat**
 9. [Hacker plants false memories in ChatGPT to steal user data in perpetuity](https://arstechnica.com/security/2024/09/false-memories-planted-in-chatgpt-give-hacker-persistent-exfiltration-channel/): **Ars Technica**
 10. [The Trifecta: How Three New Gemini Vulnerabilities in Cloud Assist, Search Model, and Browsing Allowed Private Data Exfiltration](https://www.tenable.com/blog/the-trifecta-how-three-new-gemini-vulnerabilities-in-cloud-assist-search-model-and-browsing): **Tenable**
-
-<!-- OPEN: reference 8 has no confirmed source. No Zenity Labs post carries this title. The closest candidate is https://labs.zenity.io/post/agentflayer-minimum-clicks-maximum-leaks-tilling-chatgpt-s-attack-surface-c4c7 ("AgentFlayer: Minimum Clicks, Maximum Leaks: Tilling ChatGPT's Attack Surface"). The entry lead must confirm the intended source. -->
