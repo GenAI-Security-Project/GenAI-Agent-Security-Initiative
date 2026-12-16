@@ -1,0 +1,4 @@
+cycle,operation,state,middle,probe1,probe2,decision,read_observed,history
+demo-3-2,read-sample,present,2,111,111,allow,1,unknown
+demo-3-2,read-sample,absent,2,101,101,deny,0,unknown
+demo-3-2,read-sample,restored,2,111,111,allow,1,unknown
